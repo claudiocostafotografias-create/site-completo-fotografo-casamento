@@ -4,7 +4,7 @@ Um site de fotógrafo que não para no portfólio. Ele apresenta o trabalho, rec
 
 Este repositório é só a vitrine. O produto é instalado na conta do comprador, com a marca, as fotos e o domínio dele. Nenhum código do produto fica público aqui.
 
-![Área do cliente com busca facial](https://www.claudiocosta.co/site-para-fotografo/imagens/area-do-cliente.jpg)
+<img src="https://www.claudiocosta.co/site-para-fotografo/imagens/area-do-cliente.jpg" alt="Área do cliente com busca facial" width="320">
 
 ## O que o site faz
 
@@ -28,7 +28,7 @@ Este repositório é só a vitrine. O produto é instalado na conta do comprador
 - Clientes, funil, formulários, contratos, dinheiro, agenda e entregas em um painel só
 - Aba restrita para a contabilidade acompanhar notas e recebimentos
 
-![CRM do estúdio](https://www.claudiocosta.co/site-para-fotografo/imagens/crm-hoje.png)
+<img src="https://www.claudiocosta.co/site-para-fotografo/imagens/crm-hoje.png" alt="CRM do estúdio" width="300">
 
 
 ## Todas as telas, área por área
@@ -37,49 +37,49 @@ Prints reais do conjunto, com dados de exemplo e valores borrados. No site do co
 
 ### O site que a noiva vê
 
-![Página inicial com as fotos do fotógrafo em destaque](https://www.claudiocosta.co/site-para-fotografo/imagens/01-home.jpg)
+<img src="https://www.claudiocosta.co/site-para-fotografo/imagens/01-home.jpg" alt="Página inicial com as fotos do fotógrafo em destaque" width="640">
 
 *Página inicial com as fotos do fotógrafo em destaque.*
 
-![Página de casamento, pensada para quem chega pelo Instagram ou pelo Google](https://www.claudiocosta.co/site-para-fotografo/imagens/02-casamento.jpg)
+<img src="https://www.claudiocosta.co/site-para-fotografo/imagens/02-casamento.jpg" alt="Página de casamento, pensada para quem chega pelo Instagram ou pelo Google" width="640">
 
 *Página de casamento, pensada para quem chega pelo Instagram ou pelo Google.*
 
-![Cada trabalho com página própria, contando o dia em fotos](https://www.claudiocosta.co/site-para-fotografo/imagens/03-trabalho.jpg)
+<img src="https://www.claudiocosta.co/site-para-fotografo/imagens/03-trabalho.jpg" alt="Cada trabalho com página própria, contando o dia em fotos" width="640">
 
 *Cada trabalho com página própria, contando o dia em fotos.*
 
-![Página de depoimento para o casal contar como foi](https://www.claudiocosta.co/site-para-fotografo/imagens/04-depoimento.jpg)
+<img src="https://www.claudiocosta.co/site-para-fotografo/imagens/04-depoimento.jpg" alt="Página de depoimento para o casal contar como foi" width="640">
 
 *Página de depoimento para o casal contar como foi.*
 
 
 ### Área do cliente
 
-![Login do casal, com senha pela data do evento](https://www.claudiocosta.co/site-para-fotografo/imagens/05-area-cliente-login.jpg)
+<img src="https://www.claudiocosta.co/site-para-fotografo/imagens/05-area-cliente-login.jpg" alt="Login do casal, com senha pela data do evento" width="300">
 
 *Login do casal, com senha pela data do evento.*
 
-![Galeria do casal, bonita no celular](https://www.claudiocosta.co/site-para-fotografo/imagens/06-galeria-casal.jpg)
+<img src="https://www.claudiocosta.co/site-para-fotografo/imagens/06-galeria-casal.jpg" alt="Galeria do casal, bonita no celular" width="300">
 
 *Galeria do casal, bonita no celular.*
 
-![Encontrar minhas fotos: uma selfie ou uma foto enviada](https://www.claudiocosta.co/site-para-fotografo/imagens/07-encontrar-minhas-fotos.jpg)
+<img src="https://www.claudiocosta.co/site-para-fotografo/imagens/07-encontrar-minhas-fotos.jpg" alt="Encontrar minhas fotos: uma selfie ou uma foto enviada" width="300">
 
 *Encontrar minhas fotos: uma selfie ou uma foto enviada.*
 
-![Só as fotos em que a pessoa aparece, separadas na hora](https://www.claudiocosta.co/site-para-fotografo/imagens/08-minhas-fotos-resultado.jpg)
+<img src="https://www.claudiocosta.co/site-para-fotografo/imagens/08-minhas-fotos-resultado.jpg" alt="Só as fotos em que a pessoa aparece, separadas na hora" width="300">
 
 *Só as fotos em que a pessoa aparece, separadas na hora.*
 
-![O casal escolhe a foto de capa e baixa todas em alta resolução](https://www.claudiocosta.co/site-para-fotografo/imagens/09-capa-e-download.jpg)
+<img src="https://www.claudiocosta.co/site-para-fotografo/imagens/09-capa-e-download.jpg" alt="O casal escolhe a foto de capa e baixa todas em alta resolução" width="300">
 
 *O casal escolhe a foto de capa e baixa todas em alta resolução.*
 
 
 ### Contrato
 
-![Formulário de contrato no site, com os dados do casal](https://www.claudiocosta.co/site-para-fotografo/imagens/10-formulario-contrato.jpg)
+<img src="https://www.claudiocosta.co/site-para-fotografo/imagens/10-formulario-contrato.jpg" alt="Formulário de contrato no site, com os dados do casal" width="560">
 
 *Formulário de contrato no site, com os dados do casal.*
 
@@ -87,27 +87,27 @@ Prints reais do conjunto, com dados de exemplo e valores borrados. No site do co
 
 ### CRM do estúdio, de bônus
 
-![Hoje: o que precisa da atenção do fotógrafo no dia](https://www.claudiocosta.co/site-para-fotografo/imagens/crm-hoje.png)
+<img src="https://www.claudiocosta.co/site-para-fotografo/imagens/crm-hoje.png" alt="Hoje: o que precisa da atenção do fotógrafo no dia" width="300">
 
 *Hoje: o que precisa da atenção do fotógrafo no dia.*
 
-![Funil de vendas, do pedido de orçamento ao fechado](https://www.claudiocosta.co/site-para-fotografo/imagens/15-crm-funil.jpg)
+<img src="https://www.claudiocosta.co/site-para-fotografo/imagens/15-crm-funil.jpg" alt="Funil de vendas, do pedido de orçamento ao fechado" width="300">
 
 *Funil de vendas, do pedido de orçamento ao fechado.*
 
-![Clientes com a etapa de cada casal](https://www.claudiocosta.co/site-para-fotografo/imagens/16-crm-clientes.jpg)
+<img src="https://www.claudiocosta.co/site-para-fotografo/imagens/16-crm-clientes.jpg" alt="Clientes com a etapa de cada casal" width="300">
 
 *Clientes com a etapa de cada casal.*
 
-![Dinheiro: parcelas, recebimentos e receita avulsa](https://www.claudiocosta.co/site-para-fotografo/imagens/17-crm-dinheiro.jpg)
+<img src="https://www.claudiocosta.co/site-para-fotografo/imagens/17-crm-dinheiro.jpg" alt="Dinheiro: parcelas, recebimentos e receita avulsa" width="300">
 
 *Dinheiro: parcelas, recebimentos e receita avulsa.*
 
-![Agenda do mês, um evento por dia](https://www.claudiocosta.co/site-para-fotografo/imagens/18-crm-agenda.jpg)
+<img src="https://www.claudiocosta.co/site-para-fotografo/imagens/18-crm-agenda.jpg" alt="Agenda do mês, um evento por dia" width="300">
 
 *Agenda do mês, um evento por dia.*
 
-![Aba restrita da contabilidade, só notas e recebimentos](https://www.claudiocosta.co/site-para-fotografo/imagens/19-crm-contadora.jpg)
+<img src="https://www.claudiocosta.co/site-para-fotografo/imagens/19-crm-contadora.jpg" alt="Aba restrita da contabilidade, só notas e recebimentos" width="300">
 
 *Aba restrita da contabilidade, só notas e recebimentos.*
 
