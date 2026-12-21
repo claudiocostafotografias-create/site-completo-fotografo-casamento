@@ -124,6 +124,6 @@ Licença para um estúdio. Suporte individual, sem grupo.
 
 **R$ 997 em pagamento único, sem mensalidade.** Licença para um estúdio, instalado na sua conta.
 
-A compra é feita na página oficial do produto: **[Site completo para fotógrafo de casamento](https://www.claudiocosta.co/site-para-fotografo/)**, com pagamento pelo Mercado Pago.
+A compra é feita na página oficial do produto: **[Site completo para fotógrafo de casamento](https://www.claudiocosta.co/site-para-fotografo/)**. Você preenche o formulário com os dados do estúdio e paga em seguida pelo Mercado Pago, por Pix ou cartão parcelado.
 
 O Álbum Estúdio é um produto à parte, vendido separadamente, e não está incluído neste valor: [Álbum Estúdio para fotógrafos](https://www.claudiocosta.co/editor-de-album/).
