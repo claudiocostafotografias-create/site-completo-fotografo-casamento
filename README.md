@@ -1,6 +1,6 @@
 # Site completo para fotógrafo de casamento
 
-Um site de fotógrafo que não para no portfólio. Ele apresenta o trabalho, recebe o casal, entrega as fotos e organiza o estúdio atrás da câmera.
+Um site de fotógrafo que não para no portfólio. Ele apresenta o trabalho, recebe o casal, entrega as fotos e organiza o estúdio atrás da câmera. O produto é o site completo com o CRM do estúdio de bônus.
 
 Este repositório é só a vitrine. O produto é instalado na conta do comprador, com a marca, as fotos e o domínio dele. Nenhum código do produto fica público aqui.
 
@@ -23,11 +23,6 @@ Este repositório é só a vitrine. O produto é instalado na conta do comprador
 - Formulário de contrato no próprio site, com os dados do casal
 - O fotógrafo aprova, revisa e envia para assinatura eletrônica
 - Contrato assinado guardado com cópia de segurança
-
-**Álbum Estúdio**
-- O casal acompanha a montagem do álbum e aprova pelo celular
-- A montagem com o casal é pelo computador, e quem decide o quanto o casal participa é o fotógrafo
-- Lâmina extra com valor definido pelo fotógrafo, aparecendo na tela do casal ao passar do pacote
 
 **CRM do estúdio como bônus**
 - Clientes, funil, formulários, contratos, dinheiro, agenda e entregas em um painel só
@@ -89,24 +84,6 @@ Prints reais do conjunto, com dados de exemplo e valores borrados. No site do co
 *Formulário de contrato no site, com os dados do casal.*
 
 
-### Álbum Estúdio
-
-![Montagem do álbum com bandeja de fotos e lâminas](https://www.claudiocosta.co/site-para-fotografo/imagens/12-album-montagem.jpg)
-
-*Montagem do álbum com bandeja de fotos e lâminas.*
-
-![Envio para o casal aprovar, sem vai e volta perdido](https://www.claudiocosta.co/site-para-fotografo/imagens/13-album-aprovacao.jpg)
-
-*Envio para o casal aprovar, sem vai e volta perdido.*
-
-![O álbum pronto para folhear na tela](https://www.claudiocosta.co/site-para-fotografo/imagens/11-album-livro.jpg)
-
-*O álbum pronto para folhear na tela.*
-
-![Prévia do álbum em 3D para o casal se ver no livro](https://www.claudiocosta.co/site-para-fotografo/imagens/14-album-3d.jpg)
-
-*Prévia do álbum em 3D para o casal se ver no livro.*
-
 
 ### CRM do estúdio, de bônus
 
@@ -139,7 +116,7 @@ Prints reais do conjunto, com dados de exemplo e valores borrados. No site do co
 1. Você compra pela página oficial e recebe o pacote de instalação por link com validade.
 2. A instalação roda na sua conta, com a sua marca, suas fotos e seu domínio.
 3. Você configura uma vez: nome do estúdio, logo, WhatsApp, pacotes e modelo de contrato seu.
-4. A partir daí o site, a área do cliente, o álbum e o CRM ficam no ar na sua conta, sem mensalidade para o vendedor.
+4. A partir daí o site, a área do cliente e o CRM ficam no ar na sua conta, sem mensalidade para o vendedor.
 
 Licença para um estúdio. Suporte individual, sem grupo.
 
@@ -149,6 +126,4 @@ Licença para um estúdio. Suporte individual, sem grupo.
 
 A compra é feita na página oficial do produto: **[Site completo para fotógrafo de casamento](https://www.claudiocosta.co/site-para-fotografo/)**, com pagamento pelo Mercado Pago.
 
-Enquanto isso, o Álbum Estúdio, que faz parte deste conjunto, já está à venda aqui:
-
-**[Álbum Estúdio para fotógrafos](https://www.claudiocosta.co/editor-de-album/)**
+O Álbum Estúdio é um produto à parte, vendido separadamente, e não está incluído neste valor: [Álbum Estúdio para fotógrafos](https://www.claudiocosta.co/editor-de-album/).
