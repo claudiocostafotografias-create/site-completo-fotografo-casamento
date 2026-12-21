@@ -36,6 +36,104 @@ Este repositório é só a vitrine. O produto é instalado na conta do comprador
 ![CRM do estúdio](https://www.claudiocosta.co/site-para-fotografo/imagens/crm-hoje.png)
 
 
+## Todas as telas, área por área
+
+Prints reais do conjunto, com dados de exemplo e valores borrados. No site do comprador entram a marca, as fotos e os casais dele.
+
+### O site que a noiva vê
+
+![Página inicial com as fotos do fotógrafo em destaque](https://www.claudiocosta.co/site-para-fotografo/imagens/01-home.jpg)
+
+*Página inicial com as fotos do fotógrafo em destaque.*
+
+![Página de casamento, pensada para quem chega pelo Instagram ou pelo Google](https://www.claudiocosta.co/site-para-fotografo/imagens/02-casamento.jpg)
+
+*Página de casamento, pensada para quem chega pelo Instagram ou pelo Google.*
+
+![Cada trabalho com página própria, contando o dia em fotos](https://www.claudiocosta.co/site-para-fotografo/imagens/03-trabalho.jpg)
+
+*Cada trabalho com página própria, contando o dia em fotos.*
+
+![Página de depoimento para o casal contar como foi](https://www.claudiocosta.co/site-para-fotografo/imagens/04-depoimento.jpg)
+
+*Página de depoimento para o casal contar como foi.*
+
+
+### Área do cliente
+
+![Login do casal, com senha pela data do evento](https://www.claudiocosta.co/site-para-fotografo/imagens/05-area-cliente-login.jpg)
+
+*Login do casal, com senha pela data do evento.*
+
+![Galeria do casal, bonita no celular](https://www.claudiocosta.co/site-para-fotografo/imagens/06-galeria-casal.jpg)
+
+*Galeria do casal, bonita no celular.*
+
+![Encontrar minhas fotos: uma selfie ou uma foto enviada](https://www.claudiocosta.co/site-para-fotografo/imagens/07-encontrar-minhas-fotos.jpg)
+
+*Encontrar minhas fotos: uma selfie ou uma foto enviada.*
+
+![Só as fotos em que a pessoa aparece, separadas na hora](https://www.claudiocosta.co/site-para-fotografo/imagens/08-minhas-fotos-resultado.jpg)
+
+*Só as fotos em que a pessoa aparece, separadas na hora.*
+
+![O casal escolhe a foto de capa e baixa todas em alta resolução](https://www.claudiocosta.co/site-para-fotografo/imagens/09-capa-e-download.jpg)
+
+*O casal escolhe a foto de capa e baixa todas em alta resolução.*
+
+
+### Contrato
+
+![Formulário de contrato no site, com os dados do casal](https://www.claudiocosta.co/site-para-fotografo/imagens/10-formulario-contrato.jpg)
+
+*Formulário de contrato no site, com os dados do casal.*
+
+
+### Álbum Estúdio
+
+![Montagem do álbum com bandeja de fotos e lâminas](https://www.claudiocosta.co/site-para-fotografo/imagens/12-album-montagem.jpg)
+
+*Montagem do álbum com bandeja de fotos e lâminas.*
+
+![Envio para o casal aprovar, sem vai e volta perdido](https://www.claudiocosta.co/site-para-fotografo/imagens/13-album-aprovacao.jpg)
+
+*Envio para o casal aprovar, sem vai e volta perdido.*
+
+![O álbum pronto para folhear na tela](https://www.claudiocosta.co/site-para-fotografo/imagens/11-album-livro.jpg)
+
+*O álbum pronto para folhear na tela.*
+
+![Prévia do álbum em 3D para o casal se ver no livro](https://www.claudiocosta.co/site-para-fotografo/imagens/14-album-3d.jpg)
+
+*Prévia do álbum em 3D para o casal se ver no livro.*
+
+
+### CRM do estúdio, de bônus
+
+![Hoje: o que precisa da atenção do fotógrafo no dia](https://www.claudiocosta.co/site-para-fotografo/imagens/crm-hoje.png)
+
+*Hoje: o que precisa da atenção do fotógrafo no dia.*
+
+![Funil de vendas, do pedido de orçamento ao fechado](https://www.claudiocosta.co/site-para-fotografo/imagens/15-crm-funil.jpg)
+
+*Funil de vendas, do pedido de orçamento ao fechado.*
+
+![Clientes com a etapa de cada casal](https://www.claudiocosta.co/site-para-fotografo/imagens/16-crm-clientes.jpg)
+
+*Clientes com a etapa de cada casal.*
+
+![Dinheiro: parcelas, recebimentos e receita avulsa](https://www.claudiocosta.co/site-para-fotografo/imagens/17-crm-dinheiro.jpg)
+
+*Dinheiro: parcelas, recebimentos e receita avulsa.*
+
+![Agenda do mês, um evento por dia](https://www.claudiocosta.co/site-para-fotografo/imagens/18-crm-agenda.jpg)
+
+*Agenda do mês, um evento por dia.*
+
+![Aba restrita da contabilidade, só notas e recebimentos](https://www.claudiocosta.co/site-para-fotografo/imagens/19-crm-contadora.jpg)
+
+*Aba restrita da contabilidade, só notas e recebimentos.*
+
 ## Como funciona a instalação
 
 1. Você compra pela página oficial e recebe o pacote de instalação por link com validade.
